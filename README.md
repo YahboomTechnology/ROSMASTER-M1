@@ -1,9 +1,9 @@
-# ROSMASTER M1 AI Large Model ROS2 Robot with Mecanum Wheel for Jetson NANO 4GB/Orin NANO SUPER/RDK X5/RaspberryPi 5
+# ROSMASTER M1 AI Large Model ROS2 Robot with Mecanum Wheel for Jetson Orin NANO SUPER/RDK X5/RaspberryPi 5
 ![](https://github.com/YahboomTechnology/ROSMASTER-M1/blob/main/Yahboom_ROSMASTER_M1.jpg)
 # Introduction
 The newly developed ROSMASTER M1 by Yahboom is an omnidirectional mobile embodied intelligent robot designed specifically for robotics education, ROS research, and AI multimodal interaction experiments. It adopts Mecanum wheel chassis structure, it supports precise omnidirectional movement, enabling complex trajectory control such as lateral movement, diagonal movement, and in-situ rotation, providing an excellent experimental platform for path planning and motion control algorithm research.
 
-ROSMASTER M1 can be equipped with various peripherals, including a 3D depth camera/2MP HD camera PTZ(optional), LiDAR, AI voice module, and ROS robot expansion board, building human-level 3D visual perception and environmental understanding capabilities. It supports Raspberry Pi 5, RDK X5, Jetson Nano 4GB, and Jetson Orin Nano 8G, and is fully compatible with ROS2 HUMBLE, deeply integrating with mainstream AI frameworks. Employing an innovative multimodal dual-model collaborative reasoning architecture, it efficiently integrates visual, voice, and text information, possessing human-like capabilities such as continuous dialogue, instant interruption, dynamic scene reasoning, and intentions speculation.
+ROSMASTER M1 can be equipped with various peripherals, including a 3D depth camera/2MP HD camera PTZ(optional), LiDAR, AI voice module, and ROS robot expansion board, building human-level 3D visual perception and environmental understanding capabilities. It supports Raspberry Pi 5, RDK X5, and Jetson Orin Nano 8G, and is fully compatible with ROS2 HUMBLE, deeply integrating with mainstream AI frameworks. Employing an innovative multimodal dual-model collaborative reasoning architecture, it efficiently integrates visual, voice, and text information, possessing human-like capabilities such as continuous dialogue, instant interruption, dynamic scene reasoning, and intentions speculation.
 
 Whether conducting SLAM mapping and navigation, AI visual recognition, path planning research, or carrying out multimodal human-computer interaction experiments, this robot car can meet all your needs.
 
@@ -14,7 +14,7 @@ ROSMASTER M1 adopts high-performance four-wheel Mecanum wheel structure, enablin
 
 * Multi-master platform compatibility, Meeting needs from beginner to research
 
-Supports multiple computing platforms including Raspberry Pi 5, RDK X5, Jetson Nano 4GB, and Jetson Orin Nano 8G.Compatible with ROS2 HUMBLE, it adapts to multi-level needs such as school teaching, laboratory work, and AI research, providing users with extremely high scalability and sustainability.
+Supports multiple computing platforms including Raspberry Pi 5, RDK X5, and Jetson Orin Nano 8G.Compatible with ROS2 HUMBLE, it adapts to multi-level needs such as school teaching, laboratory work, and AI research, providing users with extremely high scalability and sustainability.
 
 * Multi-sensor fusion, Building human-like 3D perception
 
